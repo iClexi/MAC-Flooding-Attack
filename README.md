@@ -1,3 +1,32 @@
+**English** &nbsp; / &nbsp; [Español](README.es.md)
+
+<h1 align="center">MAC learning and port security</h1>
+
+Record how many legitimate devices share each access port. Compare the learned addresses with the configured limit and the recorded violation counter.
+
+## Verification record
+
+Use this worksheet alongside the original lab in your own isolated network. Keep the switch, VLAN and observation period consistent between measurements.
+
+| Observation | Baseline | After the control | Evidence |
+|---|---|---|---|
+| Approved devices | | | |
+| Learned addresses | | | |
+| Violation counter | | | |
+| Interface status | | | |
+
+A phone and a computer sharing a port need a different baseline from a single workstation. Note any approved virtualization hosts too.
+
+[Download the CSV worksheet](docs/observations.csv) · [Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9600/software/release/26-x/configuration_guide/sec/b_26x_sec_9400_cg/port_security.html)
+
+---
+
+[MIT](LICENSE) for original contributions by Michael Robles. Third-party code, brands and assets retain their own terms.
+
+---
+
+<a id="original"></a>
+
 # MAC Flooding Attack Lab
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
